@@ -1,1 +1,67 @@
-Welcome to the HDR-API wiki!
+# HDR API
+
+## ⚠️ ALPHA — experimental software
+
+> HDR API is in active development. APIs and behavior can change. Native camera,
+> raster and portal features have caused game freezes and GPU-driver crashes
+> during development. Start with a small test world and keep backups.
+
+HDR API is a **display and hologram rendering library for Space Engineers**.
+Programmable blocks can draw on LCDs and project artwork from Console/Projector
+anchors. Other mods can use HDR to build local HUDs, menus and world-space interfaces.
+
+The documented release is **HDR API 0.9.8**, scene protocol
+**18**, with optional **HDR Client Renderer 0.9.12**.
+
+## What it can do
+
+- Draw text, lines, shapes, SVG, images and 3D geometry.
+- Wrap artwork onto planes, cylinders, spheres, ellipsoids or authored meshes.
+- Add flicker, moving refresh bars, depth layers, cosmetic particles, projection
+  rays and fade/wipe/dissolve transitions.
+- Show a live grid preview and display content supplied by other mods.
+- Create bounded buttons and menus using native look-and-Use interaction.
+- With the optional client renderer, show camera panoramas, raster interfaces
+  and visual portals/capture shells.
+
+Ordinary vectors and hologram effects work without a client plugin. Plugin-only
+features remain inactive and explain the requirement when the component is absent.
+Numeric drag controls and the native mouse-focus workflow are **in development**;
+see [development status](https://github.com/PommesMitChips/HDR-API/wiki/Development-Status) before depending on them.
+
+## Simple setup
+
+1. Download or clone [the repository](https://github.com/PommesMitChips/HDR-API).
+2. Copy the contents of `Mod/` into `%APPDATA%\SpaceEngineers\Mods\HDR API`.
+   The destination must contain `metadata.mod` and `Data/` directly.
+3. Add **HDR API** to your world's mod list and enable **In-game scripts**.
+4. Put a powered display and PB on the same construct. Name the display
+   **Holo Map**. On an LCD select **HDR API** as its Content.
+5. Paste the complete [DrawDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/DrawDemo.cs)
+   into the PB and run `demo`. Run `clear` to remove it.
+
+For hologram effects, name a Console or Projector **HDR Effects** and use
+[HologramEffectsDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/HologramEffectsDemo.cs).
+Each viewer using native features installs the optional client renderer. A
+dedicated server does not need that plugin. See [getting started](https://github.com/PommesMitChips/HDR-API/wiki/Getting-Started)
+for builds, installation and backend checks.
+
+## Guides and reference
+
+- [Getting started](https://github.com/PommesMitChips/HDR-API/wiki/Getting-Started)
+- [API boundaries](https://github.com/PommesMitChips/HDR-API/wiki/API-Boundaries)
+- [Programmable blocks](https://github.com/PommesMitChips/HDR-API/wiki/Programmable-Blocks)
+- [Drawing and animation](https://github.com/PommesMitChips/HDR-API/wiki/Drawing)
+- [Hologram effects](https://github.com/PommesMitChips/HDR-API/wiki/Special-Effects)
+- [Display surfaces](https://github.com/PommesMitChips/HDR-API/wiki/Display-Surfaces)
+- [Cameras and visual portals](https://github.com/PommesMitChips/HDR-API/wiki/Cameras-and-Portals)
+- [Integrating other mods](https://github.com/PommesMitChips/HDR-API/wiki/Mod-Integration)
+- [Composition recipes](https://github.com/PommesMitChips/HDR-API/wiki/Composition-Recipes)
+- [API reference](https://github.com/PommesMitChips/HDR-API/wiki/Api-Reference)
+- [Performance and troubleshooting](https://github.com/PommesMitChips/HDR-API/wiki/Performance-and-Troubleshooting)
+
+![API execution and ownership boundaries](https://raw.githubusercontent.com/wiki/PommesMitChips/HDR-API/assets/diagrams/architecture-boundaries.svg)
+
+The [complete documentation index](https://github.com/PommesMitChips/HDR-API/wiki/Documentation-Index) includes the
+maintained examples. [Source code](https://github.com/PommesMitChips/HDR-API), [release history](https://github.com/PommesMitChips/HDR-API/blob/main/CHANGELOG.md)
+and [security notes](https://github.com/PommesMitChips/HDR-API/blob/main/Security.md) remain in the repository.
