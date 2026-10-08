@@ -13,7 +13,7 @@ portals are documented
 in their [feature guides](https://github.com/PommesMitChips/HDR-API/wiki/Documentation-Index). Each guide states bounds,
 ownership, dependencies and validation limits.
 
-The optional HTML Frontend **0.2.1** and JavaScript Runtime **0.1.0** provide
+The optional HTML Frontend **0.2.2** and JavaScript Runtime **0.1.0** provide
 mod-native parsing/layout and scoped client-local ES5.1 events/timers. Callback
 errors drop unflushed changes. Confirmed restoration preserves the prior frame;
 uncertain publication retires visible output and input. Native source features

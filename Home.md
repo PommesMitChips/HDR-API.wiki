@@ -25,8 +25,10 @@ The documented release is **HDR API 0.9.11**, scene protocol
 - With the optional client renderer, show camera panoramas, raster interfaces
   and visual portals/capture shells.
 
-Optional [HTML Frontend 0.2.1](https://github.com/PommesMitChips/HDR-API/wiki/HTML-Frontend) provides a bounded HTML/CSS
-authoring profile. The separate [JavaScript Runtime 0.1.0](https://github.com/PommesMitChips/HDR-API/wiki/JavaScript-Prototype)
+Optional [HTML Frontend 0.2.2](https://github.com/PommesMitChips/HDR-API/wiki/HTML-Frontend) provides a bounded HTML/CSS
+authoring profile. Put plain HTML and inline CSS in PB Custom Data; a short
+invocation mounts it while the mod owns display setup, bindings, refresh and
+cleanup. Larger C# helpers are optional. The separate [JavaScript Runtime 0.1.0](https://github.com/PommesMitChips/HDR-API/wiki/JavaScript-Prototype)
 adds explicitly registered client-local ES5.1 scripts, closures, events and timers
 without a plugin. It is a UI prototype, not a complete browser or PB JavaScript
 endpoint. The source mod includes Jint's BSD 2-Clause license and dependency notices.
