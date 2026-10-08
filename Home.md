@@ -10,8 +10,8 @@ HDR API is a **display and hologram rendering library for Space Engineers**.
 Programmable blocks can draw on LCDs and project artwork from Console/Projector
 anchors. Other mods can use HDR to build local HUDs, menus and world-space interfaces.
 
-The documented release is **HDR API 0.9.10**, scene protocol
-**19**, with optional **HDR Client Renderer 0.9.13**.
+The documented release is **HDR API 0.9.11**, scene protocol
+**20**, with optional **HDR Client Renderer 0.9.14**.
 
 ## What it can do
 
@@ -69,6 +69,7 @@ for builds, installation and backend checks.
 - [Cameras and visual portals](https://github.com/PommesMitChips/HDR-API/wiki/Cameras-and-Portals)
 - [Integrating other mods](https://github.com/PommesMitChips/HDR-API/wiki/Mod-Integration)
 - [Composition recipes](https://github.com/PommesMitChips/HDR-API/wiki/Composition-Recipes)
+- [Combining content, surfaces and input](https://github.com/PommesMitChips/HDR-API/wiki/Composition)
 - [API reference](https://github.com/PommesMitChips/HDR-API/wiki/Api-Reference)
 - [Performance and troubleshooting](https://github.com/PommesMitChips/HDR-API/wiki/Performance-and-Troubleshooting)
 

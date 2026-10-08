@@ -1,6 +1,6 @@
 # HDR API wiki
 
-HDR API **0.9.10**, scene protocol **19**, optional Client Renderer **0.9.13**.
+HDR API **0.9.11**, scene protocol **20**, optional Client Renderer **0.9.14**.
 
 > **ALPHA:** Native rendering and input remain experimental. Offline compilation and checks do not establish live GPU, GUI/input or multiplayer acceptance.
 
@@ -23,6 +23,7 @@ Start with the API boundary for your caller. Programmable blocks declare shared 
 | [Cameras and portals](https://github.com/PommesMitChips/HDR-API/wiki/Cameras-and-Portals) | Direct camera images, panorama composition and capture shells |
 | [Mod integration](https://github.com/PommesMitChips/HDR-API/wiki/Mod-Integration) | HUD/menu consumers, source providers and renderer backends |
 | [Composition recipes](https://github.com/PommesMitChips/HDR-API/wiki/Composition-Recipes) | Complete combinations of data, artwork, surfaces and input |
+| [Composition API](https://github.com/PommesMitChips/HDR-API/wiki/Composition) | Ordered source slots, curved HTML interfaces and shared surface input |
 | [API reference](https://github.com/PommesMitChips/HDR-API/wiki/Api-Reference) | Exact versions, message channels, envelopes and command indexes |
 | [Performance and troubleshooting](https://github.com/PommesMitChips/HDR-API/wiki/Performance-and-Troubleshooting) | Budgets, missing plugins, detail, cadence and diagnostics |
 
