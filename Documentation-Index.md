@@ -1,6 +1,8 @@
 # HDR API wiki
 
-HDR API **0.9.8**, scene protocol **18**, optional Client Renderer **0.9.12**.
+HDR API **0.9.9**, scene protocol **19**, optional Client Renderer **0.9.13**.
+
+> **ALPHA:** Native rendering and input remain experimental. Offline compilation and checks do not establish live GPU, GUI/input or multiplayer acceptance.
 
 Start with the API boundary for your caller. Programmable blocks declare shared displays on blocks; mods can own local HUD/world contexts; source providers supply content; renderer backends own GPU preparation.
 
@@ -15,6 +17,7 @@ Start with the API boundary for your caller. Programmable blocks declare shared 
 | [Programmable blocks](https://github.com/PommesMitChips/HDR-API/wiki/Programmable-Blocks) | LCD/Projector/Console selection, queries and lifecycle |
 | [Drawing](https://github.com/PommesMitChips/HDR-API/wiki/Drawing) | Geometry, text, SVG, images, layers, animation and block UI |
 | [Hologram effects](https://github.com/PommesMitChips/HDR-API/wiki/Special-Effects) | Flicker, refresh bars, depth layers, particles, projector rays and transitions |
+| [Interactive controls](https://github.com/PommesMitChips/HDR-API/wiki/Interactive-Controls) | Numeric values, line/polyline/rotation constraints, two-way bindings and the persistent bundle viewer |
 | [Display surfaces](https://github.com/PommesMitChips/HDR-API/wiki/Display-Surfaces) | LCD backends, floating/curved/mesh surfaces and raster UI |
 | [Cameras and portals](https://github.com/PommesMitChips/HDR-API/wiki/Cameras-and-Portals) | Direct camera images, panorama composition and capture shells |
 | [Mod integration](https://github.com/PommesMitChips/HDR-API/wiki/Mod-Integration) | HUD/menu consumers, source providers and renderer backends |
@@ -28,10 +31,12 @@ Start with the API boundary for your caller. Programmable blocks declare shared 
 - **LCD:** [LcdDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/LcdDemo.cs).
 - **SVG and animation:** [SvgDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/SvgDemo.cs), [SvgFramesDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/SvgFramesDemo.cs).
 - **Hologram effects:** [HologramEffectsDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/HologramEffectsDemo.cs), generated as `artifacts/HologramEffectsDemo.pb.cs`.
+- **Interactive artwork:** [InteractiveControlsDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/InteractiveControlsDemo.cs), generated as `artifacts/InteractiveControlsDemo.pb.cs`; native PB mouse requires Client Renderer 0.9.13+.
 - **General surfaces:** [GeneralSurfaceDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/GeneralSurfaceDemo.cs).
 - **Direct camera sphere:** [DirectCameraSphereDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/DirectCameraSphereDemo.cs).
 - **Native portal:** [PortalDemo.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/PortalDemo.cs).
 - **HUD/menu mod:** [HudMenuModExample.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/Mods/HudMenuModExample.cs), with [HdrModApi.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Api/Mods/HdrModApi.cs).
+- **Cooperative mod controls:** [InteractiveControlsModExample.cs](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/Mods/InteractiveControlsModExample.cs); local getter/setter bindings and consumer-owned input need no client plugin.
 
 See the [categorized examples](https://github.com/PommesMitChips/HDR-API/blob/main/Examples/README.md) and [contributor/build guide](https://github.com/PommesMitChips/HDR-API/blob/main/docs/Contributing.md). Historical defaults and repairs are kept in the [release history](https://github.com/PommesMitChips/HDR-API/blob/main/CHANGELOG.md); they are not the current API reference.
 

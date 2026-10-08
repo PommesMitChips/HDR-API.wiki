@@ -8,6 +8,7 @@
 **Build displays**
 
 - [Drawing and animation](https://github.com/PommesMitChips/HDR-API/wiki/Drawing)
+- [Interactive controls](https://github.com/PommesMitChips/HDR-API/wiki/Interactive-Controls)
 - [Hologram effects](https://github.com/PommesMitChips/HDR-API/wiki/Special-Effects)
 - [Display surfaces](https://github.com/PommesMitChips/HDR-API/wiki/Display-Surfaces)
 - [Cameras and visual portals](https://github.com/PommesMitChips/HDR-API/wiki/Cameras-and-Portals)

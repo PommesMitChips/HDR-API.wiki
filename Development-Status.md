@@ -1,28 +1,46 @@
 # Development status
 
-**ALPHA.** This wiki documents HDR API 0.9.8 / Client Renderer
-0.9.12. Native rendering requires live testing and is not a
+**ALPHA.** This wiki documents HDR API 0.9.9 / Client Renderer
+0.9.13. Native rendering requires live testing and is not a
 promise of driver stability or final visual quality.
 
 ## Available in the documented release
 
 Retained drawing, SVG/text/geometry, LCD and world-space surfaces, effects,
-native look-and-Use buttons, consumer-owned mod HUD/world contexts, optional
-raster UI, direct camera panoramas and native visual portals are documented
+native look-and-Use buttons, numeric interactive controls, consumer-owned mod
+HUD/world contexts, optional raster UI, direct camera panoramas and native visual
+portals are documented
 in their [feature guides](https://github.com/PommesMitChips/HDR-API/wiki/Documentation-Index). Each guide states bounds,
 ownership, dependencies and validation limits.
 
-## In development: numeric interactive controls
+## Supported, experimental: numeric interactive controls
 
-The next interaction work introduces numeric values, sliders, constrained
-path/rotation handles, event polling and local mod value bindings. A native
-pointer provider is intended to support entering a block UI with **Use**, then
-clicking or dragging its controls until **Escape** or context loss.
+The interaction API includes bounded numeric values, sliders, constrained
+line/polyline paths and rotation handles, event polling, revision-checked writes
+and local mod value bindings. Programmable-block controls use server-validated
+declarations and canonical values. Mod consumers retain local contexts and supply
+their own cooperative input.
 
-These features are being integrated and tested. They are **not part of the
-documented release**, and the wiki does not yet present them as a stable public
-contract. Existing buttons continue to use the look-and-Use behavior described
-in [Drawing](https://github.com/PommesMitChips/HDR-API/wiki/Drawing#live-construct-and-interface-actions).
+For native block mouse interaction, use HDR API **0.9.9+** with optional
+HDR Client Renderer **0.9.13+**. Press **Use** on an authored control to focus its
+bundle, then click or drag controls on the original display. Mouse-up ends the
+current gesture and releases its value lock; it keeps the viewer session open.
+**Escape** or context loss releases the viewer session and input ownership.
+Missing native pointer support remains inactive and explains the plugin
+requirement. Cooperative mod pointer handling does not require that plugin.
+
+Offline checks cover interaction math, declaration/value admission, ownership,
+revision and gesture lifetimes, transport, and the pointer-provider state machine.
+These checks do not certify actual in-game GUI behavior or real multiplayer
+delivery. See [interactive controls](https://github.com/PommesMitChips/HDR-API/wiki/Interactive-Controls) for the exact
+commands, examples and supported display/input scopes.
+
+## Live acceptance still pending
+
+Native mouse acquisition/release, cursor placement on moving artwork, multiplayer
+gestures and final GPU visuals/performance need live-game acceptance. ALPHA APIs
+can change. Supported controls should not be read as a promise of browser-style
+text editing, arbitrary global input access or general curved-surface picking.
 
 ## Rendering and multiplayer limits
 
