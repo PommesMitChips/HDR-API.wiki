@@ -25,6 +25,12 @@ The documented release is **HDR API 0.9.11**, scene protocol
 - With the optional client renderer, show camera panoramas, raster interfaces
   and visual portals/capture shells.
 
+Optional [HTML Frontend 0.2.1](https://github.com/PommesMitChips/HDR-API/wiki/HTML-Frontend) provides a bounded HTML/CSS
+authoring profile. The separate [JavaScript Runtime 0.1.0](https://github.com/PommesMitChips/HDR-API/wiki/JavaScript-Prototype)
+adds explicitly registered client-local ES5.1 scripts, closures, events and timers
+without a plugin. It is a UI prototype, not a complete browser or PB JavaScript
+endpoint. The source mod includes Jint's BSD 2-Clause license and dependency notices.
+
 Ordinary vectors and hologram effects work without a client plugin. Plugin-only
 features remain inactive and explain the requirement when the component is absent.
 Native block UI mouse interaction requires **HDR API 0.9.9 or later** and
@@ -64,6 +70,7 @@ for builds, installation and backend checks.
 - [Drawing and animation](https://github.com/PommesMitChips/HDR-API/wiki/Drawing)
 - [Interactive controls](https://github.com/PommesMitChips/HDR-API/wiki/Interactive-Controls)
 - [HTML/CSS frontend prototype](https://github.com/PommesMitChips/HDR-API/wiki/HTML-Frontend)
+- [JavaScript runtime prototype](https://github.com/PommesMitChips/HDR-API/wiki/JavaScript-Prototype)
 - [Hologram effects](https://github.com/PommesMitChips/HDR-API/wiki/Special-Effects)
 - [Display surfaces](https://github.com/PommesMitChips/HDR-API/wiki/Display-Surfaces)
 - [Cameras and visual portals](https://github.com/PommesMitChips/HDR-API/wiki/Cameras-and-Portals)
