@@ -1,6 +1,6 @@
 # Development status
 
-**ALPHA.** This wiki documents HDR API 0.9.9 / Client Renderer
+**ALPHA.** This wiki documents HDR API 0.9.10 / Client Renderer
 0.9.13. Native rendering requires live testing and is not a
 promise of driver stability or final visual quality.
 

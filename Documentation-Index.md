@@ -1,6 +1,6 @@
 # HDR API wiki
 
-HDR API **0.9.9**, scene protocol **19**, optional Client Renderer **0.9.13**.
+HDR API **0.9.10**, scene protocol **19**, optional Client Renderer **0.9.13**.
 
 > **ALPHA:** Native rendering and input remain experimental. Offline compilation and checks do not establish live GPU, GUI/input or multiplayer acceptance.
 
@@ -18,6 +18,7 @@ Start with the API boundary for your caller. Programmable blocks declare shared 
 | [Drawing](https://github.com/PommesMitChips/HDR-API/wiki/Drawing) | Geometry, text, SVG, images, layers, animation and block UI |
 | [Hologram effects](https://github.com/PommesMitChips/HDR-API/wiki/Special-Effects) | Flicker, refresh bars, depth layers, particles, projector rays and transitions |
 | [Interactive controls](https://github.com/PommesMitChips/HDR-API/wiki/Interactive-Controls) | Numeric values, line/polyline/rotation constraints, two-way bindings and the persistent bundle viewer |
+| [HTML/CSS frontend](https://github.com/PommesMitChips/HDR-API/wiki/HTML-Frontend) | Optional plugin-free UI prototype, supported profile, backends and consumer-owned input |
 | [Display surfaces](https://github.com/PommesMitChips/HDR-API/wiki/Display-Surfaces) | LCD backends, floating/curved/mesh surfaces and raster UI |
 | [Cameras and portals](https://github.com/PommesMitChips/HDR-API/wiki/Cameras-and-Portals) | Direct camera images, panorama composition and capture shells |
 | [Mod integration](https://github.com/PommesMitChips/HDR-API/wiki/Mod-Integration) | HUD/menu consumers, source providers and renderer backends |
